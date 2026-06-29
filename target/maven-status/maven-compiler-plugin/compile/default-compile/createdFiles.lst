@@ -1,0 +1,6 @@
+com\authuser\dto\CreateUserRequest.class
+com\authuser\AuthUserApplication.class
+com\authuser\service\ManagementTokenService.class
+com\authuser\service\Auth0UserService.class
+com\authuser\controller\TestController.class
+com\authuser\controller\CreateUserController.class
